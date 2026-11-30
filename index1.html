@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahil More — Computer Science Undergrad & Full-Stack Developer from Pune, India. Interactive portfolio featuring modern web apps, systems programming, and creative UI.">
+  <meta name="keywords" content="Sahil More, Developer Portfolio, Full-Stack Developer, Computer Science Pune, Zeal College, Java, JavaScript, PHP, MySQL, C++">
+  <meta name="author" content="Sahil More">
+  <meta name="theme-color" content="#0a0d14">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahil More — Developer & Software Engineer">
+  <meta property="og:description" content="Explore selected projects, core software competencies, and interactive developer console.">
+
+  <title>Sahil More — Developer & Software Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Interactive Particle Background & Ambient Lighting -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="ambient-orb orb-1"></div>
+  <div class="ambient-orb orb-2"></div>
+
+  <!-- Global Header Navigation -->
+  <header class="site-header">
+    <a href="#hero" class="brand" aria-label="Sahil More — Home">
+      <span class="brand-badge">dev</span>
+      <span>Sahil</span>
+      <span class="dot">.</span>
+    </a>
+
+    <!-- Desktop & Mobile Navigation Links -->
+    <nav class="nav-menu" id="site-nav" aria-label="Main Navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Arsenal</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Header Actions & Controls -->
+    <div class="header-actions">
+      <!-- In-Browser Terminal Trigger -->
+      <button class="terminal-trigger-btn" id="terminal-trigger" title="Launch Developer Terminal (Ctrl+K)">
+        <i class="fa-solid fa-terminal"></i>
+        <span>Console</span>
+        <kbd>Ctrl+K</kbd>
+      </button>
+
+      <!-- Audio Effects Toggle -->
+      <button class="icon-btn" id="sound-toggle-btn" aria-label="Toggle sound effects">
+        <i class="fa-solid fa-volume-high"></i>
+      </button>
+
+      <!-- Dark / Light Theme Toggle -->
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle theme">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="menu-toggle" aria-label="Toggle mobile menu" aria-controls="site-nav" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Body -->
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content reveal-fade">
+        <div class="hero-status-pill">
+          <span class="status-dot-pulse"></span>
+          <span>Available for collaborations & internships</span>
+          <span style="opacity: 0.4">•</span>
+          <span id="pune-time-display">Pune, India</span>
+        </div>
+
+        <h1 class="hero-title">
+          Engineering scalable code with <br>
+          <span class="gradient-text">intentional design.</span>
+        </h1>
+
+        <div class="typing-container">
+          <span class="typing-prefix">&gt;</span>
+          <span class="typing-text">Full-Stack Developer</span>
+          <span class="typing-cursor"></span>
+        </div>
+
+        <p class="hero-description">
+          I'm <strong>Sahil More</strong>, a Computer Science student at Zeal College of Engineering & Research, Pune.
+          I build responsive web architectures, explore backend data systems, and solve algorithmic challenges.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="https://github.com/sahilmore4247-art" target="_blank" rel="noreferrer" class="btn btn-outline">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub Profile</span>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Get in Touch</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Visual 3D Profile Frame -->
+      <div class="hero-visual reveal-fade">
+        <div class="profile-card-3d">
+          <div class="profile-image-wrapper">
+            <img src="Rolex.jpg" alt="Sahil More — Computer Science Engineer">
+            <div class="profile-badge-overlay">
+              <div>
+                <div class="info-title">Sahil More</div>
+                <div class="info-sub">B.Tech CS Undergrad</div>
+              </div>
+              <div class="info-sub"><i class="fa-solid fa-location-dot"></i> Pune, IN</div>
+            </div>
+          </div>
+          <!-- Floating Tech Chips -->
+          <div class="floating-tech-chip chip-1">
+            <i class="fa-brands fa-js"></i>
+            <span>Full-Stack</span>
+          </div>
+          <div class="floating-tech-chip chip-2">
+            <i class="fa-solid fa-database"></i>
+            <span>MySQL & PHP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Stats Bar -->
+    <div class="stats-bar reveal-fade">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">04+</div>
+          <div class="stat-label">Core Languages</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Projects & Builds</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Hours of Coding</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Continuous Learning</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About & Interactive Code Lab Section -->
+    <section class="section" id="about">
+      <div class="section-header reveal-fade">
+        <div class="section-tag">
+          <i class="fa-solid fa-compass"></i>
+          <span>01 / Profile & Philosophy</span>
+        </div>
+        <h2 class="section-heading">Curious mind. <span>Rigorous execution.</span></h2>
+        <p class="section-subtext">Blending core computer science fundamentals with modern interactive web development.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio reveal-fade">
+          <p>
+            I am a B.Tech Computer Science student at <strong>Zeal College of Engineering & Research in Pune</strong>.
+            My journey began with curiosity about how software shapes daily experiences, which evolved into a dedicated passion for engineering reliable, accessible digital products.
+          </p>
+          <p>
+            Rather than staying within theoretical confines, I actively build functional full-stack platforms, design structured relational databases, and write maintainable code in <strong>JavaScript, Java, C++, and PHP</strong>.
+          </p>
+          <div class="highlight-box">
+            <p><i class="fa-solid fa-terminal" style="color: var(--accent-lime); margin-right: 0.5rem;"></i> "Simplicity is prerequisite for reliability." I focus on writing clear, performant code that solves real problems without unnecessary bloat.</p>
+          </div>
+          <div style="margin-top: 1rem;">
+            <a href="https://www.linkedin.com/in/sahilmore-7195933a2" target="_blank" rel="noreferrer" class="btn btn-primary">
+              <i class="fa-brands fa-linkedin"></i>
+              <span>View LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Live Code Inspector -->
+        <div class="code-inspector-card reveal-fade">
+          <div class="code-header">
+            <div class="window-dots">
+              <div class="dot red"></div>
+              <div class="dot yellow"></div>
+              <div class="dot green"></div>
+            </div>
+            <div class="code-tabs">
+              <button class="code-tab-btn active" data-tab="developer.ts">developer.ts</button>
+              <button class="code-tab-btn" data-tab="experience.json">experience.json</button>
+              <button class="code-tab-btn" data-tab="connect.sh">connect.sh</button>
+            </div>
+          </div>
+          <div class="code-body">
+            <pre><code id="interactive-code-content"><span class="c-comment">// Sahil More — Profile Snapshot</span>
+<span class="c-keyword">interface</span> <span class="c-func">Engineer</span> {
+  name: <span class="c-keyword">string</span>;
+  education: <span class="c-keyword">string</span>;
+  location: <span class="c-keyword">string</span>;
+  stack: <span class="c-keyword">string</span>[];
+  focus: <span class="c-keyword">string</span>;
+}
+
+<span class="c-keyword">export const</span> <span class="c-var">sahil</span>: <span class="c-func">Engineer</span> = {
+  name: <span class="c-str">'Sahil More'</span>,
+  education: <span class="c-str">'B.Tech Computer Science (Zeal College)'</span>,
+  location: <span class="c-str">'Pune, India'</span>,
+  stack: [<span class="c-str">'JavaScript'</span>, <span class="c-str">'Java'</span>, <span class="c-str">'C++'</span>, <span class="c-str">'PHP'</span>, <span class="c-str">'MySQL'</span>],
+  focus: <span class="c-str">'Scalable Full-Stack Web Architecture'</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="section" id="projects">
+      <div class="section-header reveal-fade">
+        <div class="section-tag">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>02 / Selected Works</span>
+        </div>
+        <h2 class="section-heading">Featured builds & <span>software prototypes.</span></h2>
+        <p class="section-subtext">Practical projects designed to demonstrate clean architecture, responsiveness, and problem solving.</p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="projects-filter-bar reveal-fade">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Applications</button>
+        <button class="filter-btn" data-filter="systems">Core & Systems</button>
+        <button class="filter-btn" data-filter="creative">Creative UI</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: Direct Link Hands -->
+        <article class="project-card reveal-fade" data-category="web">
+          <div class="project-thumbnail">
+            <div class="project-mockup-screen">
+              <div class="mockup-bar">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-icon" style="color: var(--accent-coral);"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Direct Link Hands</div>
+                <div class="mockup-tag">Transparent NGO Aid</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-category">Full-Stack Platform</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Direct Link Hands</h3>
+            <p class="project-desc">
+              A community donation web application connecting donors directly with verified causes. Engineered with secure donor workflows and database persistence.
+            </p>
+            <ul class="tech-tag-list">
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Bootstrap 5</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-footer-actions">
+              <a href="https://github.com/sahilmore4247-art" target="_blank" rel="noreferrer" class="project-link">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+              <button class="project-btn-inspect" data-project-id="direct-link">
+                <span>Architecture</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Developer Workspace Portfolio 2.0 -->
+        <article class="project-card reveal-fade" data-category="creative">
+          <div class="project-thumbnail">
+            <div class="project-mockup-screen">
+              <div class="mockup-bar">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-icon" style="color: var(--accent-cyan);"><i class="fa-solid fa-code"></i></div>
+                <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">Portfolio & Console 2.0</div>
+                <div class="mockup-tag">Interactive Terminal & Canvas</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-category">Creative Engineering</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">DevSpace Portfolio 2.0</h3>
+            <p class="project-desc">
+              An interactive developer experience featuring a built-in terminal CLI, Web Audio synthesized feedback, custom HTML5 particle canvas, and dual theme engine.
+            </p>
+            <ul class="tech-tag-list">
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 Canvas</li>
+              <li>Web Audio API</li>
+              <li>CSS Variables</li>
+            </ul>
+            <div class="project-footer-actions">
+              <a href="https://github.com/sahilmore4247-art" target="_blank" rel="noreferrer" class="project-link">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+              <button class="project-btn-inspect" data-project-id="portfolio-v2">
+                <span>Architecture</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Algorithm & Data Structure Visualizer -->
+        <article class="project-card reveal-fade" data-category="systems">
+          <div class="project-thumbnail">
+            <div class="project-mockup-screen">
+              <div class="mockup-bar">
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+                <span class="mockup-dot"></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-icon" style="color: var(--accent-lime);"><i class="fa-solid fa-network-wired"></i></div>
+                <div style="font-weight: 700; font-size: 0.95rem; color: #fff;">DSA Core Suite</div>
+                <div class="mockup-tag">C++ & JS Benchmarks</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-category">Systems & Algorithms</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Algorithm & DSA Suite</h3>
+            <p class="project-desc">
+              Algorithmic problem-solving routines, tree traversals, and sorting algorithms implemented in C++ and JavaScript with time/space complexity analysis.
+            </p>
+            <ul class="tech-tag-list">
+              <li>C++</li>
+              <li>Data Structures</li>
+              <li>Algorithms</li>
+              <li>Optimization</li>
+            </ul>
+            <div class="project-footer-actions">
+              <a href="https://github.com/sahilmore4247-art" target="_blank" rel="noreferrer" class="project-link">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+              <button class="project-btn-inspect" data-project-id="algo-visualizer">
+                <span>Architecture</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Technical Arsenal & Skills Section -->
+    <section class="section" id="skills">
+      <div class="section-header reveal-fade">
+        <div class="section-tag">
+          <i class="fa-solid fa-microchip"></i>
+          <span>03 / Technical Arsenal</span>
+        </div>
+        <h2 class="section-heading">Technologies I use to <span>ship software.</span></h2>
+        <p class="section-subtext">A balanced mix of foundational computer science, backend systems, and modern web frameworks.</p>
+      </div>
+
+      <div class="skills-layout-grid reveal-fade">
+        <!-- Cluster 1: Programming Languages -->
+        <div class="skill-cluster-card">
+          <div class="cluster-header">
+            <div class="cluster-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Core Languages</h3>
+          </div>
+          <div class="skills-pills-wrap">
+            <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+            <div class="skill-pill"><i class="fa-brands fa-java"></i> Java</div>
+            <div class="skill-pill"><i class="fa-solid fa-c"></i> C++</div>
+            <div class="skill-pill"><i class="fa-solid fa-c"></i> C Language</div>
+            <div class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</div>
+            <div class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3 / SCSS</div>
+          </div>
+        </div>
+
+        <!-- Cluster 2: Web & Backend -->
+        <div class="skill-cluster-card">
+          <div class="cluster-header">
+            <div class="cluster-icon" style="color: var(--accent-lime); background: rgba(163,230,53,0.1);"><i class="fa-solid fa-server"></i></div>
+            <h3>Web & Databases</h3>
+          </div>
+          <div class="skills-pills-wrap">
+            <div class="skill-pill"><i class="fa-brands fa-php"></i> PHP</div>
+            <div class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</div>
+            <div class="skill-pill"><i class="fa-brands fa-bootstrap"></i> Bootstrap 5</div>
+            <div class="skill-pill"><i class="fa-solid fa-network-wired"></i> RESTful APIs</div>
+            <div class="skill-pill"><i class="fa-solid fa-diagram-project"></i> Relational Schema</div>
+          </div>
+        </div>
+
+        <!-- Cluster 3: Development Tools & Workflow -->
+        <div class="skill-cluster-card">
+          <div class="cluster-header">
+            <div class="cluster-icon" style="color: var(--accent-coral); background: rgba(251,113,133,0.1);"><i class="fa-solid fa-toolbox"></i></div>
+            <h3>Tools & Workflow</h3>
+          </div>
+          <div class="skills-pills-wrap">
+            <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</div>
+            <div class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</div>
+            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> VS Code</div>
+            <div class="skill-pill"><i class="fa-solid fa-terminal"></i> Linux / Bash</div>
+            <div class="skill-pill"><i class="fa-solid fa-paper-plane"></i> Postman</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Collaboration Section -->
+    <section class="section" id="contact">
+      <div class="contact-container reveal-fade">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div class="section-tag">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>04 / Get in Touch</span>
+            </div>
+            <h2 class="contact-headline">
+              Have an idea or opportunity?<br>
+              <em>Let's build it together.</em>
+            </h2>
+            <p style="color: var(--text-secondary); line-height: 1.7;">
+              I am actively seeking software engineering internships, collaborative web projects, and open-source opportunities.
+              Feel free to reach out via email or connect on LinkedIn.
+            </p>
+
+            <div class="contact-email-card">
+              <span class="email-address-text">sahilmore4247@gmail.com</span>
+              <button class="copy-btn" id="copy-email-btn" title="Copy email address">
+                <i class="fa-regular fa-copy"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <div class="social-links-grid">
+              <a href="https://www.linkedin.com/in/sahilmore-7195933a2" target="_blank" rel="noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/sahilmore4247-art" target="_blank" rel="noreferrer" class="social-link-btn">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" class="form-control" placeholder="e.g. Alex Johnson" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email">Your Email</label>
+              <input type="email" id="form-email" class="form-control" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Message / Opportunity</label>
+              <textarea id="form-message" class="form-control" placeholder="Tell me about your project, idea, or role..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; justify-content: center;">
+              <span>Send Message</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Terminal / Command Modal -->
+  <div class="terminal-modal-backdrop" id="terminal-modal" role="dialog" aria-modal="true" aria-label="Developer Console">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-title">
+          <i class="fa-solid fa-terminal"></i>
+          <span>sahil@portfolio-os:~$</span>
+        </div>
+        <button class="terminal-close-btn" id="terminal-close" aria-label="Close terminal">&times;</button>
+      </div>
+
+      <div class="terminal-output" id="terminal-output">
+        <div class="terminal-entry">
+          <div class="cmd-line">$ welcome</div>
+          <div class="cmd-result">Sahil More — Developer Interactive Shell v2.4
+Type 'help' to inspect available system commands or click the chips below.</div>
+        </div>
+      </div>
+
+      <div class="terminal-quick-cmds">
+        <span class="quick-cmd-chip" data-cmd="help">help</span>
+        <span class="quick-cmd-chip" data-cmd="about">about</span>
+        <span class="quick-cmd-chip" data-cmd="skills">skills</span>
+        <span class="quick-cmd-chip" data-cmd="projects">projects</span>
+        <span class="quick-cmd-chip" data-cmd="contact">contact</span>
+        <span class="quick-cmd-chip" data-cmd="theme">theme</span>
+        <span class="quick-cmd-chip" data-cmd="time">time</span>
+        <span class="quick-cmd-chip" data-cmd="clear">clear</span>
+      </div>
+
+      <div class="terminal-input-bar">
+        <span class="terminal-prompt">$</span>
+        <input type="text" id="terminal-input" class="terminal-input" placeholder="Type command here (e.g. help, skills, projects)..." autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Architecture Modal -->
+  <div class="project-modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-label="Project Architecture">
+    <div class="project-modal-card">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-lime); margin-bottom: 0.5rem;" id="modal-category">CATEGORY</div>
+      <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-main);" id="modal-title">Project Title</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.6;" id="modal-overview">Overview</p>
+      
+      <h4 style="font-size: 1rem; margin-bottom: 0.75rem; color: var(--text-main);">Technical Architecture & Design Decisions</h4>
+      <ul style="color: var(--text-secondary); padding-left: 1.2rem; margin-bottom: 1.5rem; line-height: 1.8;" id="modal-architecture-list">
+        <!-- Injected via script.js -->
+      </ul>
+
+      <h4 style="font-size: 0.9rem; margin-bottom: 0.6rem; color: var(--text-main);">Technology Stack</h4>
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem;" id="modal-tags">
+        <!-- Injected via script.js -->
+      </div>
+
+      <div>
+        <a href="#" target="_blank" rel="noreferrer" id="modal-github-link" class="btn btn-primary">
+          <i class="fa-brands fa-github"></i>
+          <span>Inspect Source on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Footer -->
+  <footer class="site-footer">
+    <div>
+      <span>© <span id="year"></span> Sahil More. All rights reserved.</span>
+    </div>
+    <div class="footer-center">
+      <span>Built with</span>
+      <i class="fa-solid fa-heart"></i>
+      <span>& modern web standards</span>
+    </div>
+    <a href="#hero" class="back-to-top-btn" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
